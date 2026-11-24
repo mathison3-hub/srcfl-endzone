@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-20T17:30:57.554877+00:00",
+  "generated_at": "2026-11-24T19:55:04.572092+00:00",
   "league_id": "298919",
   "current_season": {
     "year": 2026,
-    "current_week": 11,
+    "current_week": 12,
     "teams": [
       {
         "manager": "Dallas Sessions",
         "team_name": "Bonnie Blue 42",
         "team_id": 1,
-        "wins": 6,
+        "wins": 7,
         "losses": 4,
-        "points_for": 1328.5,
-        "points_against": 1086.9,
+        "points_for": 1459.7,
+        "points_against": 1196.6,
         "standing": 5,
         "division": "Minder",
         "previous_rank": 4
@@ -22,10 +22,10 @@
         "team_name": "Bets on Jets",
         "team_id": 2,
         "wins": 3,
-        "losses": 7,
-        "points_for": 1198.4,
-        "points_against": 1344.7,
-        "standing": 10,
+        "losses": 8,
+        "points_for": 1315.1,
+        "points_against": 1461.9,
+        "standing": 12,
         "division": "Baughfense",
         "previous_rank": 11
       },
@@ -33,10 +33,10 @@
         "manager": "cody callahan",
         "team_name": "Driven' D'brickashawe'd",
         "team_id": 3,
-        "wins": 5,
+        "wins": 6,
         "losses": 5,
-        "points_for": 1219.9,
-        "points_against": 1195.7,
+        "points_for": 1343.6,
+        "points_against": 1297.6,
         "standing": 6,
         "division": "Baughfense",
         "previous_rank": 6
@@ -46,9 +46,9 @@
         "team_name": "Out With Ahernia",
         "team_id": 4,
         "wins": 3,
-        "losses": 7,
-        "points_for": 1148.8,
-        "points_against": 1256.1,
+        "losses": 8,
+        "points_for": 1263.3,
+        "points_against": 1372.5,
         "standing": 11,
         "division": "Baughfense",
         "previous_rank": 12
@@ -57,10 +57,10 @@
         "manager": "Nick Cicchetti",
         "team_name": "Ladies and Edelman",
         "team_id": 5,
-        "wins": 6,
+        "wins": 7,
         "losses": 4,
-        "points_for": 1123.0,
-        "points_against": 1177.9,
+        "points_for": 1258.6,
+        "points_against": 1288.0,
         "standing": 2,
         "division": "Baughfense",
         "previous_rank": 5
@@ -70,9 +70,9 @@
         "team_name": "NH 2 NEW LIFE",
         "team_id": 6,
         "wins": 8,
-        "losses": 2,
-        "points_for": 1353.1,
-        "points_against": 1155.5,
+        "losses": 3,
+        "points_for": 1455.0,
+        "points_against": 1279.2,
         "standing": 3,
         "division": "Minder",
         "previous_rank": 1
@@ -82,9 +82,9 @@
         "team_name": "LaPorta Potties",
         "team_id": 7,
         "wins": 4,
-        "losses": 6,
-        "points_for": 1146.3,
-        "points_against": 1217.6,
+        "losses": 7,
+        "points_for": 1256.0,
+        "points_against": 1348.8,
         "standing": 8,
         "division": "Baughfense",
         "previous_rank": 8
@@ -94,9 +94,9 @@
         "team_name": "My Name Is Matt",
         "team_id": 8,
         "wins": 8,
-        "losses": 2,
-        "points_for": 1198.9,
-        "points_against": 1079.6,
+        "losses": 3,
+        "points_for": 1309.0,
+        "points_against": 1215.2,
         "standing": 1,
         "division": "Minder",
         "previous_rank": 2
@@ -105,10 +105,10 @@
         "manager": "Eric Kardesh",
         "team_name": "Wings At The Wheel",
         "team_id": 9,
-        "wins": 6,
+        "wins": 7,
         "losses": 4,
-        "points_for": 1354.9,
-        "points_against": 1229.0,
+        "points_for": 1471.3,
+        "points_against": 1343.5,
         "standing": 4,
         "division": "Minder",
         "previous_rank": 3
@@ -117,11 +117,11 @@
         "manager": "Greg Baudo",
         "team_name": "Butt  Dart King",
         "team_id": 10,
-        "wins": 3,
+        "wins": 4,
         "losses": 7,
-        "points_for": 1208.5,
-        "points_against": 1357.2,
-        "standing": 12,
+        "points_for": 1325.7,
+        "points_against": 1473.8,
+        "standing": 9,
         "division": "Minder",
         "previous_rank": 10
       },
@@ -129,10 +129,10 @@
         "manager": "Jeff Pilon",
         "team_name": "Dirty  Birds",
         "team_id": 11,
-        "wins": 4,
+        "wins": 5,
         "losses": 6,
-        "points_for": 1051.9,
-        "points_against": 1129.2,
+        "points_for": 1172.7,
+        "points_against": 1229.6,
         "standing": 7,
         "division": "Baughfense",
         "previous_rank": 9
@@ -142,10 +142,10 @@
         "team_name": "Mathisunday Funday",
         "team_id": 12,
         "wins": 4,
-        "losses": 6,
-        "points_for": 1171.7,
-        "points_against": 1274.6,
-        "standing": 9,
+        "losses": 7,
+        "points_for": 1272.2,
+        "points_against": 1395.4,
+        "standing": 10,
         "division": "Minder",
         "previous_rank": 7
       }
@@ -156,62 +156,62 @@
     "highest_score": {
       "manager": "Nick Cicchetti",
       "team_name": "Ladies and Edelman",
-      "score": 41.26,
-      "opponent_score": 0,
+      "score": 135.56,
+      "opponent_score": 110.08,
       "won": true
     },
     "lowest_score": {
-      "manager": "Dallas Sessions",
-      "team_name": "Bonnie Blue 42",
-      "score": 0,
-      "opponent_score": 9.2,
+      "manager": "Chris Mathison",
+      "team_name": "Mathisunday Funday",
+      "score": 100.46,
+      "opponent_score": 120.76,
       "won": false
     },
-    "closest_game_margin": 0.2,
+    "closest_game_margin": 0.6,
     "closest_game_team": {
-      "manager": "Eric Kardesh",
-      "team_name": "Wings At The Wheel",
-      "score": 6.48,
-      "opponent_score": 6.7,
-      "won": false
+      "manager": "Greg Baudo",
+      "team_name": "Butt  Dart King",
+      "score": 117.2,
+      "opponent_score": 116.64,
+      "won": true
     },
-    "biggest_blowout_margin": 41.3,
+    "biggest_blowout_margin": 25.5,
     "biggest_blowout_team": {
       "manager": "Kevin Fisher",
       "team_name": "My Name Is Matt",
-      "score": 0,
-      "opponent_score": 41.26,
+      "score": 110.08,
+      "opponent_score": 135.56,
       "won": false
     },
     "highest_score_in_a_loss": {
-      "manager": "Eric Kardesh",
-      "team_name": "Wings At The Wheel",
-      "score": 6.48,
-      "opponent_score": 6.7,
+      "manager": "Adam Christie",
+      "team_name": "Bets on Jets",
+      "score": 116.64,
+      "opponent_score": 117.2,
       "won": false
     },
     "lowest_score_in_a_win": {
-      "manager": "Ethan Furtek",
-      "team_name": "NH 2 NEW LIFE",
-      "score": 3.0,
-      "opponent_score": 0,
+      "manager": "Eric Kardesh",
+      "team_name": "Wings At The Wheel",
+      "score": 116.36,
+      "opponent_score": 114.56,
       "won": true
     },
     "best_single_player": {
-      "manager": "Nick Cicchetti",
-      "team_name": "Ladies and Edelman",
-      "player_name": "C.J. Stroud",
-      "points": 26.5
+      "manager": "Eric Kardesh",
+      "team_name": "Wings At The Wheel",
+      "player_name": "Dak Prescott",
+      "points": 44.9
     },
     "best_bench": {
-      "manager": "Ethan Furtek",
-      "team_name": "NH 2 NEW LIFE",
-      "points": 16.4
+      "manager": "Jeff Pilon",
+      "team_name": "Dirty  Birds",
+      "points": 57.7
     },
     "mickey_miles": {
       "manager": "cody callahan",
-      "drop": 193.0,
-      "this_week": 0,
+      "drop": 69.3,
+      "this_week": 123.6,
       "last_week": 193.0
     }
   },
@@ -2629,29 +2629,29 @@
         "description": "Lives on the waiver wire, adding constantly."
       },
       {
-        "manager": "Chris Mathison",
-        "trades": 0,
-        "waiver_adds": 18,
-        "tag": "The Waiver Hawk",
-        "description": "Lives on the waiver wire, adding constantly."
-      },
-      {
         "manager": "Chris Blentzas",
         "trades": 0,
-        "waiver_adds": 18,
+        "waiver_adds": 19,
         "tag": "The Waiver Hawk",
         "description": "Lives on the waiver wire, adding constantly."
       },
       {
-        "manager": "cody callahan",
-        "trades": 2,
-        "waiver_adds": 10,
-        "tag": "The Steady Hand",
-        "description": "A measured amount of activity \u2014 no extremes either way."
+        "manager": "Chris Mathison",
+        "trades": 0,
+        "waiver_adds": 19,
+        "tag": "The Waiver Hawk",
+        "description": "Lives on the waiver wire, adding constantly."
       },
       {
         "manager": "Ethan Furtek",
         "trades": 0,
+        "waiver_adds": 12,
+        "tag": "The Steady Hand",
+        "description": "A measured amount of activity \u2014 no extremes either way."
+      },
+      {
+        "manager": "cody callahan",
+        "trades": 2,
         "waiver_adds": 10,
         "tag": "The Steady Hand",
         "description": "A measured amount of activity \u2014 no extremes either way."
@@ -2694,7 +2694,7 @@
       {
         "manager": "Jeff Pilon",
         "trades": 0,
-        "waiver_adds": 3,
+        "waiver_adds": 4,
         "tag": "The Steady Hand",
         "description": "A measured amount of activity \u2014 no extremes either way."
       }
@@ -2733,7 +2733,7 @@
       "total_seasons": 16
     },
     "longest_drought": {
-      "manager": "Jeff Pilon",
+      "manager": "Nick Cicchetti",
       "seasons": 3
     }
   },
@@ -2892,8 +2892,8 @@
   ],
   "streaks": {
     "active_win_streak": {
-      "manager": "Nick Cicchetti",
-      "length": 3
+      "manager": "Dallas Sessions",
+      "length": 6
     },
     "active_loss_streak": {
       "manager": "Adam Christie",
@@ -2920,8 +2920,8 @@
     "manager": "Adam Christie",
     "team_name": "Bets on Jets",
     "wins": 104,
-    "losses": 119,
-    "win_pct": 0.466
+    "losses": 120,
+    "win_pct": 0.464
   },
   "elo_ratings": [
     {
@@ -2930,15 +2930,15 @@
     },
     {
       "manager": "Ethan Furtek",
-      "rating": 1619
+      "rating": 1587
     },
     {
       "manager": "Chris Mathison",
-      "rating": 1611
+      "rating": 1579
     },
     {
       "manager": "Dallas Sessions",
-      "rating": 1537
+      "rating": 1569
     },
     {
       "manager": "Nick Cicchetti",
@@ -2946,7 +2946,11 @@
     },
     {
       "manager": "Eric Kardesh",
-      "rating": 1495
+      "rating": 1527
+    },
+    {
+      "manager": "cody callahan",
+      "rating": 1484
     },
     {
       "manager": "Adam Christie",
@@ -2954,15 +2958,11 @@
     },
     {
       "manager": "Chris Blentzas",
-      "rating": 1464
-    },
-    {
-      "manager": "cody callahan",
-      "rating": 1452
+      "rating": 1432
     },
     {
       "manager": "Marty Ahern",
-      "rating": 1435
+      "rating": 1403
     },
     {
       "manager": "Greg Baudo",
@@ -2970,7 +2970,7 @@
     },
     {
       "manager": "Jeff Pilon",
-      "rating": 1352
+      "rating": 1384
     }
   ]
 }
