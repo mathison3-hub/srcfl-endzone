@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:05:53.158779+00:00",
+  "generated_at": "2026-12-18T15:37:04.011527+00:00",
   "league_id": "298919",
   "current_season": {
     "year": 2026,
@@ -51,7 +51,7 @@
         "points_against": 1606.2,
         "standing": 8,
         "division": "Baughfense",
-        "previous_rank": 11
+        "previous_rank": 8
       },
       {
         "manager": "Nick Cicchetti",
@@ -87,7 +87,7 @@
         "points_against": 1701.9,
         "standing": 10,
         "division": "Baughfense",
-        "previous_rank": 8
+        "previous_rank": 9
       },
       {
         "manager": "Kevin Fisher",
@@ -123,7 +123,7 @@
         "points_against": 1899.8,
         "standing": 11,
         "division": "Minder",
-        "previous_rank": 10
+        "previous_rank": 11
       },
       {
         "manager": "Jeff Pilon",
@@ -135,7 +135,7 @@
         "points_against": 1608.0,
         "standing": 9,
         "division": "Baughfense",
-        "previous_rank": 9
+        "previous_rank": 10
       },
       {
         "manager": "Chris Mathison",
@@ -152,67 +152,67 @@
     ]
   },
   "weekly_awards": {
-    "week": 14,
+    "week": 15,
     "highest_score": {
-      "manager": "Marty Ahern",
-      "team_name": "Out With Ahernia",
-      "score": 169.18,
-      "opponent_score": 74.24,
+      "manager": "Chris Blentzas",
+      "team_name": "LaPorta Potties",
+      "score": 33.88,
+      "opponent_score": 12.0,
       "won": true
     },
     "lowest_score": {
-      "manager": "Greg Baudo",
-      "team_name": "Butt  Dart King",
-      "score": 74.24,
-      "opponent_score": 169.18,
+      "manager": "Dallas Sessions",
+      "team_name": "Bonnie Blue 42",
+      "score": 0,
+      "opponent_score": 0,
       "won": false
     },
-    "closest_game_margin": 3.8,
+    "closest_game_margin": 0,
     "closest_game_team": {
-      "manager": "Kevin Fisher",
-      "team_name": "My Name Is Matt",
-      "score": 103.06,
-      "opponent_score": 99.24,
-      "won": true
+      "manager": "Dallas Sessions",
+      "team_name": "Bonnie Blue 42",
+      "score": 0,
+      "opponent_score": 0,
+      "won": false
     },
-    "biggest_blowout_margin": 94.9,
+    "biggest_blowout_margin": 29.2,
     "biggest_blowout_team": {
-      "manager": "Greg Baudo",
-      "team_name": "Butt  Dart King",
-      "score": 74.24,
-      "opponent_score": 169.18,
+      "manager": "Eric Kardesh",
+      "team_name": "Wings At The Wheel",
+      "score": 0,
+      "opponent_score": 29.2,
       "won": false
     },
     "highest_score_in_a_loss": {
-      "manager": "Adam Christie",
-      "team_name": "Bets on Jets",
-      "score": 132.84,
-      "opponent_score": 143.56,
+      "manager": "Jeff Pilon",
+      "team_name": "Dirty  Birds",
+      "score": 12.0,
+      "opponent_score": 33.88,
       "won": false
     },
     "lowest_score_in_a_win": {
-      "manager": "Kevin Fisher",
-      "team_name": "My Name Is Matt",
-      "score": 103.06,
-      "opponent_score": 99.24,
+      "manager": "Nick Cicchetti",
+      "team_name": "Ladies and Edelman",
+      "score": 8.6,
+      "opponent_score": 0,
       "won": true
     },
     "best_single_player": {
-      "manager": "Eric Kardesh",
-      "team_name": "Wings At The Wheel",
-      "player_name": "Jaxon Smith-Njigba",
-      "points": 43.1
+      "manager": "Chris Blentzas",
+      "team_name": "LaPorta Potties",
+      "player_name": "Brock Purdy",
+      "points": 29.6
     },
     "best_bench": {
-      "manager": "Dallas Sessions",
-      "team_name": "Bonnie Blue 42",
-      "points": 74.2
+      "manager": "Kevin Fisher",
+      "team_name": "My Name Is Matt",
+      "points": 0
     },
     "mickey_miles": {
-      "manager": "Dallas Sessions",
-      "drop": 26.9,
-      "this_week": 114.1,
-      "last_week": 140.9
+      "manager": "Marty Ahern",
+      "drop": 169.2,
+      "this_week": 0,
+      "last_week": 169.2
     }
   },
   "historical_seasons": [
@@ -2631,7 +2631,7 @@
       {
         "manager": "Dallas Sessions",
         "trades": 2,
-        "waiver_adds": 24,
+        "waiver_adds": 25,
         "tag": "The Waiver Hawk",
         "description": "Lives on the waiver wire, adding constantly."
       },
@@ -2643,14 +2643,14 @@
         "description": "Lives on the waiver wire, adding constantly."
       },
       {
-        "manager": "Kevin Fisher",
+        "manager": "Ethan Furtek",
         "trades": 0,
-        "waiver_adds": 15,
-        "tag": "The Steady Hand",
-        "description": "A measured amount of activity \u2014 no extremes either way."
+        "waiver_adds": 17,
+        "tag": "The Waiver Hawk",
+        "description": "Lives on the waiver wire, adding constantly."
       },
       {
-        "manager": "Ethan Furtek",
+        "manager": "Kevin Fisher",
         "trades": 0,
         "waiver_adds": 15,
         "tag": "The Steady Hand",
@@ -2728,7 +2728,7 @@
       "total_seasons": 16
     },
     "least_appearances": {
-      "manager": "Greg Baudo",
+      "manager": "Eric Kardesh",
       "count": 5,
       "total_seasons": 16
     },
@@ -2896,8 +2896,8 @@
       "length": 9
     },
     "active_loss_streak": {
-      "manager": "Adam Christie",
-      "length": 9
+      "manager": "Greg Baudo",
+      "length": 4
     },
     "alltime_win_streak": {
       "manager": "Dallas Sessions",
@@ -2937,40 +2937,40 @@
       "rating": 1601
     },
     {
-      "manager": "Eric Kardesh",
-      "rating": 1559
-    },
-    {
       "manager": "Ethan Furtek",
       "rating": 1550
+    },
+    {
+      "manager": "Eric Kardesh",
+      "rating": 1541
+    },
+    {
+      "manager": "cody callahan",
+      "rating": 1524
     },
     {
       "manager": "Nick Cicchetti",
       "rating": 1513
     },
     {
-      "manager": "cody callahan",
-      "rating": 1505
+      "manager": "Chris Blentzas",
+      "rating": 1447
     },
     {
-      "manager": "Chris Blentzas",
-      "rating": 1434
+      "manager": "Adam Christie",
+      "rating": 1445
     },
     {
       "manager": "Marty Ahern",
       "rating": 1433
     },
     {
-      "manager": "Adam Christie",
-      "rating": 1432
-    },
-    {
       "manager": "Greg Baudo",
-      "rating": 1363
+      "rating": 1350
     },
     {
       "manager": "Jeff Pilon",
-      "rating": 1358
+      "rating": 1345
     }
   ]
 }
