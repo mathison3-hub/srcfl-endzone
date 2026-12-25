@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:30:05.261758+00:00",
+  "generated_at": "2026-12-25T16:14:37.086591+00:00",
   "league_id": "298919",
   "current_season": {
     "year": 2026,
@@ -152,67 +152,67 @@
     ]
   },
   "weekly_awards": {
-    "week": 15,
+    "week": 16,
     "highest_score": {
-      "manager": "Chris Mathison",
-      "team_name": "Mathisunday Funday",
-      "score": 137.7,
-      "opponent_score": 101.44,
+      "manager": "Nick Cicchetti",
+      "team_name": "Ladies and Edelman",
+      "score": 22.36,
+      "opponent_score": 0,
       "won": true
     },
     "lowest_score": {
-      "manager": "Jeff Pilon",
-      "team_name": "Dirty  Birds",
-      "score": 65.5,
-      "opponent_score": 100.38,
-      "won": false
-    },
-    "closest_game_margin": 1.1,
-    "closest_game_team": {
-      "manager": "Eric Kardesh",
-      "team_name": "Wings At The Wheel",
-      "score": 128.74,
-      "opponent_score": 129.8,
-      "won": false
-    },
-    "biggest_blowout_margin": 119.4,
-    "biggest_blowout_team": {
       "manager": "Kevin Fisher",
       "team_name": "My Name Is Matt",
-      "score": 119.4,
+      "score": 0,
+      "opponent_score": 0,
+      "won": false
+    },
+    "closest_game_margin": 0,
+    "closest_game_team": {
+      "manager": "Kevin Fisher",
+      "team_name": "My Name Is Matt",
+      "score": 0,
+      "opponent_score": 0,
+      "won": false
+    },
+    "biggest_blowout_margin": 22.4,
+    "biggest_blowout_team": {
+      "manager": "Nick Cicchetti",
+      "team_name": "Ladies and Edelman",
+      "score": 22.36,
       "opponent_score": 0,
       "won": true
     },
     "highest_score_in_a_loss": {
-      "manager": "Eric Kardesh",
-      "team_name": "Wings At The Wheel",
-      "score": 128.74,
-      "opponent_score": 129.8,
+      "manager": "Kevin Fisher",
+      "team_name": "My Name Is Matt",
+      "score": 0,
+      "opponent_score": 0,
       "won": false
     },
     "lowest_score_in_a_win": {
-      "manager": "Nick Cicchetti",
-      "team_name": "Ladies and Edelman",
-      "score": 77.6,
+      "manager": "Chris Blentzas",
+      "team_name": "LaPorta Potties",
+      "score": 4.0,
       "opponent_score": 0,
       "won": true
     },
     "best_single_player": {
-      "manager": "Chris Mathison",
-      "team_name": "Mathisunday Funday",
-      "player_name": "Bryce Young",
-      "points": 39.5
+      "manager": "Nick Cicchetti",
+      "team_name": "Ladies and Edelman",
+      "player_name": "C.J. Stroud",
+      "points": 18.1
     },
     "best_bench": {
-      "manager": "Dallas Sessions",
-      "team_name": "Bonnie Blue 42",
-      "points": 104.1
+      "manager": "Jeff Pilon",
+      "team_name": "Dirty  Birds",
+      "points": 18.6
     },
     "mickey_miles": {
-      "manager": "Marty Ahern",
-      "drop": 67.7,
-      "this_week": 101.4,
-      "last_week": 169.2
+      "manager": "Chris Mathison",
+      "drop": 137.7,
+      "this_week": 0,
+      "last_week": 137.7
     }
   },
   "historical_seasons": [
@@ -2643,18 +2643,18 @@
         "description": "Lives on the waiver wire, adding constantly."
       },
       {
-        "manager": "Ethan Furtek",
+        "manager": "Kevin Fisher",
         "trades": 0,
         "waiver_adds": 17,
         "tag": "The Waiver Hawk",
         "description": "Lives on the waiver wire, adding constantly."
       },
       {
-        "manager": "Kevin Fisher",
+        "manager": "Ethan Furtek",
         "trades": 0,
-        "waiver_adds": 15,
-        "tag": "The Steady Hand",
-        "description": "A measured amount of activity \u2014 no extremes either way."
+        "waiver_adds": 17,
+        "tag": "The Waiver Hawk",
+        "description": "Lives on the waiver wire, adding constantly."
       },
       {
         "manager": "cody callahan",
@@ -2733,7 +2733,7 @@
       "total_seasons": 16
     },
     "longest_drought": {
-      "manager": "Jeff Pilon",
+      "manager": "Nick Cicchetti",
       "seasons": 3
     }
   },
@@ -2892,12 +2892,12 @@
   ],
   "streaks": {
     "active_win_streak": {
-      "manager": "Chris Mathison",
-      "length": 4
+      "manager": "Chris Blentzas",
+      "length": 2
     },
     "active_loss_streak": {
-      "manager": "Greg Baudo",
-      "length": 4
+      "manager": "Jeff Pilon",
+      "length": 5
     },
     "alltime_win_streak": {
       "manager": "Dallas Sessions",
@@ -2930,31 +2930,31 @@
     },
     {
       "manager": "Chris Mathison",
-      "rating": 1624
+      "rating": 1600
     },
     {
       "manager": "Dallas Sessions",
-      "rating": 1582
+      "rating": 1596
     },
     {
       "manager": "Ethan Furtek",
       "rating": 1568
     },
     {
+      "manager": "Nick Cicchetti",
+      "rating": 1529
+    },
+    {
       "manager": "Eric Kardesh",
-      "rating": 1541
+      "rating": 1527
     },
     {
       "manager": "cody callahan",
-      "rating": 1524
-    },
-    {
-      "manager": "Nick Cicchetti",
-      "rating": 1513
+      "rating": 1507
     },
     {
       "manager": "Chris Blentzas",
-      "rating": 1447
+      "rating": 1470
     },
     {
       "manager": "Adam Christie",
@@ -2966,11 +2966,11 @@
     },
     {
       "manager": "Greg Baudo",
-      "rating": 1350
+      "rating": 1366
     },
     {
       "manager": "Jeff Pilon",
-      "rating": 1345
+      "rating": 1329
     }
   ]
 }
